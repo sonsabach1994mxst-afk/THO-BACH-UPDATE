@@ -1,33 +1,33 @@
 {
-  "version": "8.0.8",
-  "notes": "THO BACH 8.0.8 - Smart Teacher review, support and Word layout test.",
+  "version": "8.0.9",
+  "notes": "THO BACH 8.0.9 - Smart Teacher review, support and Word layout test.",
   "packages": {
     "android": {
-      "notes": "THO BACH 8.0.8 - Smart Teacher review, support and Word layout test.",
-      "version": "8.0.8",
+      "notes": "THO BACH 8.0.9 - Smart Teacher review, support and Word layout test.",
+      "version": "8.0.9",
       "size": 35783181,
-      "sha256": "daad70c8f8002170b78d730fa7f2859442198321f6d5447c12cdc94469c669b0",
+      "sha256": "994c8ef7e892c892e0fb3b54d47d33f1add41ab7cc0494864ee143bc33c5f723",
       "parts": [
-        "71c37d297159364dcd2ae574fc24377b9264f4e10281cdcca0dc84a19335d97c",
-        "3361a5acb1ebbbd020d0452f981222ac992255f0bcff205e69a187fed914fad8",
-        "92ec97babf9554b5e49fef36365b3be4586d94437668f513d096f50f6213bef9",
-        "ff6332cffb33b44db2377bc2c376d5e4a3cd81b7cee7f92aef211b416d7335ed",
-        "e018265a2c956a96cf27d5883a8d6a32e6fbb163aebba1e62b7014177fd1c719",
-        "917324fd60bf47786a8af24833713a2281c59fb886b9db579fdf2cf9fbf35251",
-        "d6f6f5e55006d937aae063dfe72f205010834c4e0a93211f0f3ce11a6e069687",
-        "237d03c6c64ebb317cd0869c22011be0c74694bc3bba83eb65b7042db59ca8c0",
-        "0772c27acb9b6dc829196d0135c0a89372a35923a44a2b7e03c950536c12550a",
-        "3ac6df8e75b78840553738360ea6cabf2639489570d9fed44763811774ebb193",
-        "5b8260062e9cd0f8e341d89c5cbac745c7ff44dfe89dc68c7e93100d1d88960c",
-        "96bebd24cac6c6582adf50159c8c936e8858952545515af8580a93d1e5c44900",
-        "e04e69891e22c6ad823659dd030a2737ed42cf6c8ce91f148e9c371fd81c3d59",
-        "ed73596c97e4a0d2a7d67662dd0b1957a9a05a0244056187dbde00bba2472527",
-        "4676f80381397b4773538196ef79d35c0df743d3a226d69bf759ee5e6be88e6f",
-        "8c0598bd93fc97d75101f7636422b8cf626be5f14dcc8d67e7919528e14ddb9e",
-        "8fea638455bba8cd1456f7d91415589fb5f80d8d8a43bd87088ed311deade8b2",
-        "6d11f536a522f1e38ef3e8d2da7e545d6f83d9c8c7129415b04f9439c2d52e81"
+        "8e031072e0946c7bb4fb85b10aa3898f691fa6b6ad8ebdee806ebe7c2bc6423b",
+        "bc4f4597f0b0a6b0ea4e1dff697bae31a0c0abf6bb2c94e32893cb72279d2707",
+        "f0d31fd58491cfec938eb82d2d7ed41fb31d883cd1cb4aae0080da0bd98c0183",
+        "26f1d68f96f78ab005976e677c413bbe322e43b2bdaad57fbc1f60e91c65154a",
+        "07e2a24da3cbf64a98b4a6868aa8700b087e1183f38ed56de8841b278f24451f",
+        "e321e3b65615200e54047cd645632f32bb9564a4aed37e5f3001534b26ff776d",
+        "12131a9beaf298608f3754f721d6a1a81b9398cfd6423326428bc65c8f45f63e",
+        "f6e8c0244efdc1e44c0c47283983b8f4187bf7ac54a0da077b39eba99e12386a",
+        "e5e8fda694ef22a956db3595335cabbbfd81343e8125c39362f450f221f4882a",
+        "e2ee7c952875b4548a51969e1e8a395c5ca39b17d1f4b8b15723bf812352dcf8",
+        "b44fce50b29717feb629438220101dfe9a74f6f64aa4f88c28a7def5001558b7",
+        "b8150c0fdadfb8b90ac13369a29cf4e5a53262a3f0c36dc5aeb4af8854ab4bb9",
+        "ba900f69450e05280efa2beb56c125c15fa9a9e4defcc428e8ac9e24d522cdcb",
+        "c27832e2c08c5c6bffe3a1658898f79ec8c9cacc63e557cdacd394818242f921",
+        "05f433ccbcacf1a1d6e373aada72187d01ef1cea40e1a1dd3a17889f3cf4c69f",
+        "906024a096647038d1cf9cf59f0171cede63353a7ddb8ac806b05d52269121c7",
+        "38ca5c7f30b8c8853f648768579d25e9d25d852fb5712e59e9e0bc4fdc4a3ff1",
+        "23925ec7bd07534b2ef3b5fbc6ef9036632046ebc6a7d9f38c25d727ae7ede85"
       ]
     }
   },
-  "signature70": "gqh0RKLQTixAVROS7nvtegbKuiE0wwkJtOUsiROb83whwQfkohENXOcx9TE0rwmHtr8nwZjrf9UBqa5JPiBN06qR+Q8zyIEzGg3VqEdelcogKYlfbViya+q5uNPtYv7y9cJKVNhDfTtmbT76e1MQDYk7AM8rJgkw4EW5eHKJgTjYTr7vz9g9Qv4JAM4TvXlyJw2P0zk/XMIrfzO5T3DJIoFt1JRZ/zNVJyF5Akr4VNKusa3ENL42cTEjy8La/vtCb4Qll8qt4LDIQSsr1oxNqflP4rYZnaYyi6q6gC7UvbK2WiMaRGU0FfpVIqoatxFZcVuucOcKTNxs5LF82T+j8yoXjadtKNohHffPXvCdNCNLksUxVkjtZ2twpXwqWbbNHJEJl1Wm54FWwfaWVScg2zLvi8ozZfk+NQTaGaRoAd0fQk9oF26K3CBEFQpbqIJOBOsIdPY7Th0pQk9HRkAWtW7MELwXyMuYZb9ba6uE+paRwRJ4muyXg9nwPP/Bwr5p"
+  "signature70": "LpreTVZBGUofefyDDlQOnkUKss1NTo7s9O6q7dZIDOp4+PsozpIYZBGplaBqFkhBrvPnvVhmCX+0b95KA1NLedJwKFg3JI5JScxHCcafAq0uI79568SatFgTZ6EC6XBQPnMjOSQLtlyFI3/JdmffLcXEP12NjsopcW8nY8iLabiOWzy/rqiRc1tfbyUhi6/3C6RZ+iQkEO/UG4sqVQqWaXnkQntfkzNWn60Z1kmsWw5gXa9Lx2R+NzVkhQrJ0Uqcgd+5DQoLULlWiPszafogB8PRVriRubxKwJp7Ln+LfrwHGigz1pcNvlv4m5XPg8+UDmq2pT/H+FzYslTvRtJx8Dc5JGSWQuQQzpJnjEMnlslzBVd+mhBozCDoPbpvRKJJShoxXWI0UE2H1CfLBQaeSUtzGwYtUDp2oH+MY8IEHpE/3MB5zPTpqHUqTM7pP7pnFW5Wb6XV4wfZlkVhLZ/KhUiyG3e9aEbRSNbN81z7puTvWAt7Mq4qj/qXwj8peHl1"
 }
