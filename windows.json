@@ -1,0 +1,33 @@
+{
+  "version": "8.1.6",
+  "notes": "THO BACH 8.1.6 - Smart Teacher, cover selection and lesson plan layout. Test release.",
+  "packages": {
+    "windows": {
+      "notes": "THO BACH 8.1.6 - Smart Teacher, cover selection and lesson plan layout. Test release.",
+      "size": 39633539,
+      "sha256": "bc27e9f9517dd26cce04d603cf92d0497d8a78cef8a747bf73a961bd0f0e65a0",
+      "parts": [
+        "eecd57cbf90afff5d2fa5ba0ddba84c2db9e9baea50dbc122c4e8002197b3183",
+        "1b843a59f31e4282f78fcfb4d0933c78e1917418d35825d3b35d9af2c1b26cc8",
+        "7507484aaa2d304334439195764b1e3b81967a5124011e234a2be7b65b7d2a52",
+        "3f1993f40c4dff0c4aa4fafe279308513a8eabfdeb802d849ad0b820ff2e9257",
+        "6dad16cdf90f7638cd965c8c1d393811388be9f77c38876ce507299f08a254a0",
+        "50e188595b8a5125103ef56819d15dc6c025097f99f6e257b05b07030afb8391",
+        "1bf0c0be94abb1da368a8b5395fc1c1ef8bea34f9d06ed43bd1358c21c4c1a9c",
+        "ad59135471ec7d10aa0bbd19d8d8a4624d22f9a4a932cf716de8d7dd03464ffc",
+        "f7e1d807c92abd7fe5cbc56c52e2149a534927f959d8a9a9961cf8189d50d069",
+        "3efbc32787b9f8f6cd4f64f9f13d1a075efd5910afb7137005048dde09eebc62",
+        "8fc59ab70e6c7ddd5d462ecb4abe562353de335492c37c82c54db55278a061e4",
+        "8544234e939bafa5be297c564e0fbdcb23632539b9b0c5b054b764ee59b6440d",
+        "e5c6d849c6999a44b9f97009fd9e0487759f4689a0b1a0a7e12893a4391e47a3",
+        "53563805eafe0690f5ad461b0e57df99416a7b1403324370a9d8f76e10e10070",
+        "5ba8d5a483c2b527accc2f72b0b9a605f08d5b4c420e8c0e55a8e282f3958774",
+        "6f2414925dc09b290d72133d3bc5dcd38685a0e5ec3e1936ee4129b0bd42c60f",
+        "b6e192f51180ddb3453d807ea6f2a68c326beb25e41087b6f5177e96edff59db",
+        "d41195b60d511f4ea1f24e7ead91efa24ea46e94a61d96a0b12c9a73afb119b4",
+        "3391870a43ca013a7b4af9a234ec0a20663ef966c14355c9d25d25c0c4252648"
+      ]
+    }
+  },
+  "signature70": "MeQiKZdnln6nd42ndBGNs89iLRHNF5qfItMhNjkp+rtWoP3uiq0HtFWtFRy6SQ/T71fGiRzZMK/y+vcGFX+DyvazH6Anx/2LVi2G3gu6nWKa99pg46nHXrogJx/udZQPXpCjEe1dsC+pDcK/iZxEj5sLAyC0f6wvkcY1DYGdPR/hVKYLzKjBzqwW75rnF7xSryCMmOZrXLYL6ZrJJYEVlpzhENjBRDxJmmVwH5siFY1zJX5I+cyaXH9C9Kj1egoyS9K9+XDkpW+yI5mJGaDhjiRYvkMOF5kT2giyEVHHfvFDRPx/S4bIuJ58ySC6CLqhcNNtuJcSOZAvTC1P1uNpC5NqqN994j/glfT3r5734YwVvz0d5lQ25UbxYKiljfZwokiiBROMAPfnIOuHYPIm3IjnNYWTsWODQ2Qy4Xce4J+t7J6hOo6DXDLfew2OIHmmCXlPYiPrY7Aq3aO8hcQCfWIcDPnyeQs8JNeXl1jNveOdzNWnoBOyxG3XbyluGImW"
+}
