@@ -1,33 +1,33 @@
 {
-  "version": "8.1.8",
-  "notes": "THO BACH 8.1.8 - Shared Word/PDF layout, deeper age-specific lesson content.",
+  "version": "8.2.2",
+  "notes": "THO BACH 8.2.2 - Smart Teacher, lesson planning and classroom tools.",
   "packages": {
     "android": {
-      "notes": "THO BACH 8.1.8 - Shared Word/PDF layout, deeper age-specific lesson content.",
-      "size": 39449101,
-      "sha256": "a867c262b659827de6c4cb5d625f3bdba25ab9ddc359382cb4cb9ccf3505a653",
+      "notes": "THO BACH 8.2.2 - Smart Teacher, lesson planning and classroom tools.",
+      "size": 39469581,
+      "sha256": "ed304d7ae7e99a9cc8a3991025da9800126f860428d588b80f14cc55a88319b5",
       "parts": [
-        "3b96f2115718c5b952f313326665ec8638fc3b6f03e54eeebb0d2d59c5c9d4e8",
-        "aafc797b255385a777fdceee302af19e24cd5f489473ab018b39f1cab0667942",
-        "f253047e45607d55270d802d07a07c2da81a77cdaee1eae63a75e534fab5187d",
-        "9553e25c34f0cbdc6dd8e6ca9a66001324293b2108abccad4a4d1c8ba8bf708e",
-        "813bfba36910ad9975c0bce377d53ee7e56ad55a2fd4698358265b02fe13d5e4",
-        "08a457250df4a118e132248aa0bb2d46355cbafe3d9d5bdb0f5d328e512fa25d",
-        "ccbef660c81c2ddec061137bd39df8393e48d0383711c7fe52f808ac49ffe0fe",
-        "a9c680be1296b1b3b8bbb0e02a6f8646372c12de0f5e74d72bab9ee2ec36c147",
-        "2c9d254a550e6f356ed298a3a54b334db1b4cbcbd4cf12b2a331362efa65b699",
-        "602afe831d243583f13207cb80889442cf70127c4cdaf56eb59fc2097b053783",
-        "d65b5bbe987b1aa2c65dfad784563760b5f824b1dc658389e79a5c98055d0f65",
-        "c14664ab0a1f3a193fed3eb0ec0a5c1f42f3247a2d1733ae761aa2df4f54c587",
-        "90fdd612fb495154f74f1fc6069c9e448047b170abc487d8e3f796494a08602f",
-        "4606efb3c299ebe414451d5f33de6490c19986c86cd4fc393d6196e73eb13aff",
-        "2224a76a9b7914edc4fdf785503978029dbda8a459233b368743d6094b8ce613",
-        "0bb6178eda2e4576673a43b386774b27fa41c00175ea7db9795ef05889468d9c",
-        "1394288c2fc705b9faf7bea4f1aa7b2f15a6e8d20d709e0a500870096809441d",
-        "49eaa24f85a2af5b18e618f415cc8bd0f171d1a20271e48d031eb80ca335f796",
-        "ea1abeac08dce31b8f26c0838148e20c13972bbdce8530bba6553404ddecb2f7"
+        "ee842f986dd2d1a885355c4a2b0b37b656080e641247c288f166f2a2c1d8ecbf",
+        "6b90a6f89c3e7906a78e24e77806dfb9f1c2f0fcf49f36d94fa23d318b9a4dcc",
+        "ad7bf91f92e4bf6dcb7cfc9571c1064b6733c04f2dcb1f8012e8e060b112daa2",
+        "9cbeb6853dc98e221f4fe8a70dac9b6aecc6c7d1d897c0b8327b66c0ca75edc3",
+        "f5d5ca0b64f74e584222e340f8acbc83171e4392c2d3689fd8d58ed556a5d073",
+        "3bdc7871327c71dd2becd4887a4913fe35cfa3e7d2ccba6ef93dfe24f54f48b6",
+        "e64dc3adddf82f4ac60a9c095f0945ef73c4eb910c64e6af53fc91ede563c08c",
+        "5850c7cfb3dea5d3b103b6a869ee84a92ffc7bd537fb80b2b68d5dd24b734fd9",
+        "5ceae771e588127981c6e043d89e4236a22cb6d960338a9467a47f4273644ae3",
+        "1ce5bd9716066b4f648e78cff26e6d98d3ecf769ee2f59342d36e626876fde31",
+        "7627a312422e7875d9285d8ce055e2a81a6df489fcd5d3ae27aed08449a4d65b",
+        "e90d306b3779297f5410d151fe2a6f2f053af86ccc399b70b5c64708c45c5c63",
+        "0bc52162de8dc26842967174c0403a7f0bdb97eae1de166096ec938e2fecc118",
+        "d0405a50438bd09521354a6325b06ffc4141d7054f340d7f59c9b5d06a09c1b3",
+        "360011c0fd172a046dcf281e5a5eb82fe8d551803001dfea4239d18c611d1ef8",
+        "50e7598d77bf0c91b70fddb7cd264fe13b8ce0fa72ba26f8ce4ccccd618a99c4",
+        "9926f579f176926c2efb9fbdb8cbb8036d77a260b7fe72b7126e6f2716fd27d6",
+        "20d79c7aeacb9e61e4b3689f8a2574d9cc04a4969488455fe80df17c8ae55baf",
+        "75a450e9787775971ef8c465ab6179c5efa9c0b94c6c60d131dc074da1283f0d"
       ]
     }
   },
-  "signature70": "ukFxLgpTD5HSV6pPwHYR1lwEyAAEuwwXnKc28knQvdNHv8z7uNBc/w9//BCpwXmkGjp2bW+ybg7emfFz8uFwUm1+HTc8d3h8GhAHJrYuybGpr+zDw5EBcV+b1Ax3H9a+36s41CMXnl0Yv0tC0RZrCBSg6nG0M+P0YFYyZZlBekhkgtJX3/lj8TKhQ7SYvA2YhfN4LklqEexFySSbB1+zaQcxWf29wAvAWTqU+ib3yVJ+wnxzUZzmUqW/DZ6U6p01PJT5PTu7aJ8jRng+7OgybuydUGGlcCp2hpR/wkf47dOxE/Bc+dogTagTG0YtrRZMCgJuNmA/RxXPDMtJwEC7S+wkRExZlO3ovYxjLH/ftJA1n7Dsxi/DdBMGV673bLt8eO4l8lXX/g3BSETRdEiDIlsf9Yg3BE1UehuShzb1cyWLGboQ8ekWBbWRXJiY23CA4osb/7umE4lrogCqcvk/9lXWbsPXfneKyaA+yf+DhmhRiz4QkayO7Ri2LeQmIadl"
+  "signature70": "HzTbiqFGVySuraVN8yuCKVwNM4VMKBOp7IGrPwx9R59AJjkomtIVF9kR55NUtJ/w9JEptUNSqDhIXIjj/NKqp2EKEMvLXZBikfEJjyEQVm1FPMACuQBQMIngt8HtZAwI/b8SCnn4MPxK5PaL1ScNa0LYHjd9WPzGn4zlGMSiOMoj07gMLsp/9k6LHY4AJZNDgVWlG/meMPM6D3QbYzYjjvqFg8pJoby046EarJpDcaD/jAT+J1AlDKalktycoHJv0Mzjxg1wLM14lmpzTFcuSEwCBWrKhABYXFzTOj+2EnXmn7jxcEsH3LtQ3kpAbchQnb5G2iHt7ZR/TKPilAA+R2647d5zw9phMGQnQm5LmMunE/MFExerBf9sLcqtoNJaibKB7XVZEDwTEx7WOfttIQILR+Q4W7f4cFFeQBnrNIqdFL5IxM2H/FXj1yAWgp18roIa41LMAJ/A8V6aJfZSWkYxkxk1DBp+AOxiQk0GJ8cyIiBCRQiqBkxR5TXUXzKm"
 }
